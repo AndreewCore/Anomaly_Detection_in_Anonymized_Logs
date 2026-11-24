@@ -1,0 +1,5 @@
+dataset,fecha_captura_utc,entorno,commit_pipeline,tratamiento,campo,eventos_conservados,sesiones_normales_verificadas,sesiones_ataque,n_usuarios_originales,n_ips_originales,exposicion_usuarios_pct,exposicion_ips_pct,n_hosts_visibles,n_huellas_clave_visibles
+captura_propia_docker_2026_11_24,2026-11-24,linux_docker_loopback,aa435e3,original,ninguno,19,3,0,1,1,100,100,1,1
+captura_propia_docker_2026_11_24,2026-11-24,linux_docker_loopback,aa435e3,seudonimizada,ambos,19,3,0,1,1,0,0,1,1
+captura_propia_docker_2026_11_24,2026-11-24,linux_docker_loopback,aa435e3,suprimida,ip,19,3,0,1,1,100,0,1,1
+captura_propia_docker_2026_11_24,2026-11-24,linux_docker_loopback,aa435e3,ip_generalizada,ip,19,3,0,1,1,100,0,1,1

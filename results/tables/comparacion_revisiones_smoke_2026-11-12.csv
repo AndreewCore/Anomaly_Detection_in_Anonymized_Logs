@@ -1,0 +1,17 @@
+dataset,inicio_captura_utc,segmento,commit_pipeline,revision,fraccion_cobertura,probabilidad_acierto,semilla_revision,detector,eventos_revisados,etiquetas_cambiadas,n_total,n_ok,n_sin_normales,n_sin_ataques_en_prueba,n_pares_vs_baseline,n_scores_distintos_vs_baseline,f1_mean,recall_mean
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,baseline,,,,isolation_forest,0,0,48,48,0,0,48,0,0.5833,0.5833
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,baseline,,,,ssif,0,0,48,38,10,0,38,0,0.7368,0.7368
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,baseline,,,,umbral,0,0,24,24,0,0,24,0,1.0000,1.0000
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,baseline,,,,umbral_calibrado,0,0,24,19,5,0,19,0,0.7368,0.7368
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,cobertura,0.6,,0,isolation_forest,7,0,48,48,0,0,48,0,0.5833,0.5833
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,cobertura,0.6,,0,ssif,7,0,48,38,10,0,38,0,0.7368,0.7368
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,cobertura,0.6,,0,umbral,7,0,24,24,0,0,24,0,1.0000,1.0000
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,cobertura,0.6,,0,umbral_calibrado,7,0,24,19,5,0,19,0,0.7368,0.7368
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aleatorio,,,0,isolation_forest,11,5,48,48,0,0,48,0,0.5833,0.5833
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aleatorio,,,0,ssif,11,5,48,38,10,0,38,14,0.6842,0.6842
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aleatorio,,,0,umbral,11,5,24,24,0,0,24,0,1.0000,1.0000
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aleatorio,,,0,umbral_calibrado,11,5,24,19,5,0,19,7,0.7368,0.7368
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aciertos,,0.75,0,isolation_forest,11,4,48,48,0,0,48,0,0.5833,0.5833
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aciertos,,0.75,0,ssif,11,4,48,38,10,0,38,14,0.6316,0.6316
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aciertos,,0.75,0,umbral,11,4,24,24,0,0,24,0,1.0000,1.0000
+lab_concentrado,2026-11-12T15:56:57.000Z,1,aa435e3,aciertos,,0.75,0,umbral_calibrado,11,4,24,19,5,0,19,7,0.7368,0.7368
